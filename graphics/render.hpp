@@ -1,6 +1,6 @@
 #pragma once
 
-#include "../geometry/torus.hpp"
+#include "../geometry/shape.hpp"
 #include "../math/mat.hpp"
 #include "screen.hpp"
 
@@ -10,5 +10,5 @@ class Renderer {
 
  public:
   Renderer(Screen& screen);
-  void render(const Torus& torus, const Matrix& rotation);
+  void render(const Shape& shape, const Matrix& rotation);
 };

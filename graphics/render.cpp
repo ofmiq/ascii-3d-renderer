@@ -4,7 +4,7 @@
 
 Renderer::Renderer(Screen& screen) : screen(screen) {}
 
-void Renderer::render(const Torus& torus, const Matrix& rotation) {
+void Renderer::render(const Shape& shape, const Matrix& rotation) {
   const double camera_distance = 5.0;
   const double focal_length = 30.0;
   const double aspect = 2.0;
@@ -13,7 +13,7 @@ void Renderer::render(const Torus& torus, const Matrix& rotation) {
 
   const std::string shades = ".,-~:;=!*#$@";
 
-  for (const Vertex& vertex : torus.get_vertices()) {
+  for (const Vertex& vertex : shape.get_vertices()) {
     Vector position = rotation * vertex.position;
     position.z += camera_distance;
 

@@ -1,15 +1,8 @@
 #pragma once
 
-#include <vector>
+#include "shape.hpp"
 
-#include "../math/vec.hpp"
-
-struct Vertex {
-  Vector position;
-  Vector normal;
-};
-
-class Torus {
+class Torus : public Shape {
  private:
   double major_radius;
   double minor_radius;
@@ -19,5 +12,5 @@ class Torus {
 
  public:
   Torus(double major_radius, double minor_radius, size_t rings, size_t sides);
-  const std::vector<Vertex>& get_vertices() const;
+  const std::vector<Vertex>& get_vertices() const override;
 };
