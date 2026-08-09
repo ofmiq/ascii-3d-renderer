@@ -1,6 +1,7 @@
 #pragma once
 
 #include <vector>
+
 #include "../math/vec.hpp"
 
 struct Vertex {

@@ -4,10 +4,10 @@
 
 Torus::Torus(double major_radius, double minor_radius, size_t rings, size_t sides)
     : major_radius(major_radius), minor_radius(minor_radius), rings(rings), sides(sides) {
-  for (std::size_t i = 0; i < rings; ++i) {
+  for (size_t i = 0; i < rings; ++i) {
     const double phi = 2.0 * M_PI * i / rings;
 
-    for (std::size_t j = 0; j < sides; ++j) {
+    for (size_t j = 0; j < sides; ++j) {
       const double theta = 2.0 * M_PI * j / sides;
 
       Vertex vertex;
