@@ -4,6 +4,8 @@
 
 #include "../math/vec.hpp"
 
+enum class ShapeType { Sphere, Cube, Torus };
+
 struct Vertex {
   Vector position;
   Vector normal;
